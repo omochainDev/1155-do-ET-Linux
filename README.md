@@ -7,7 +7,8 @@ Baseado em: Debian <br>
 Interfaçe: XFCE <br>
 Games: GNOME Games, SuperTux, Steam Installer <br>
 Utilitários: Drivers MESA e Wine <br>
-Video no YT:
+Video no YT: <br>
+Download: https://pixeldrain.com/u/bngwDHBr
 ## Galeria/Wallpapers
 ![BLISS](1155BLISS.png) <br>
 ![CPU](1155CPU.png) <br>
