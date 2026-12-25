@@ -5,8 +5,8 @@ OBS: Isso é um projeto com intenção de presentear o 1155 do ET no Natal de 20
 ## Características
 Baseado em: Debian <br>
 Interfaçe: XFCE <br>
-Games: GNOME Games, SuperTux, Steam Installer
-Utilitários: Drivers MESA e Wine
+Games: GNOME Games, SuperTux, Steam Installer <br>
+Utilitários: Drivers MESA e Wine <br>
 Video no YT:
 ## Galeria/Wallpapers
 ![BLISS](1155BLISS.png) <br>
